@@ -1,9 +1,11 @@
 {
   "describe": {
-    "description":"Test2"
+    "source-name": "BDEW, Destatis"
+
   },
   "annotate": {
     "notes": "*) Addition nicht möglich, da viele der Unternehmen auf mehreren Wertschöpfungsstufen tätig sind und somit mehrfach erfasst wurden.<br><br>Stand: 12/2025",
-    "source-name": "BDEW, Destatis"
+    "description":"Test2"
+    
   }
 }
