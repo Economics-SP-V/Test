@@ -1,6 +1,7 @@
 {
   "describe": {
-    "source-name": "BDEW, Destatis"
+    "source-name": "BDEW, Destatis",
+    "intro":"Dies ist die Beschreibung, Test!"
 
   },
   "annotate": {
